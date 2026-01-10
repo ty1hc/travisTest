@@ -1,15 +1,40 @@
 .container {
-    background-color: aqua;
     display: grid;
-    grid-template-columns: auto auto;
-    grid-template-rows: auto auto auto;
-    border: 4px;
+    grid-template-columns: repeat(3, 1fr);  /* 3列等宽 */
+   height: 80vh;
+   top: 40vh;
+    gap: 10px;
 }
-.grid-item1 {
-    background-color: blueviolet;
+.grid-item {
+    border: black 1px solid;
+      border-radius: 5px;
+      background-color: lightblue;
+      text-align: center;
+      width: 30vw;
 }
 
 .item1 {
     grid-column: 1;
-    grid-row: 1 span 3;
+    grid-row: span 4;
+}
+
+.pop-image {
+    position: absolute;
+    max-height: 80vh;
+    max-width: 80vw;
+    top: 10vh;
+    left: 10vw;
+    background-color: rgba(123, 96, 187, 0.219);
+    img {
+        max-width: calc(80vw);
+        max-height: calc(80vh - 20px);
+
+    }
+}
+
+.close-button {
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-radius: 50%;
 }

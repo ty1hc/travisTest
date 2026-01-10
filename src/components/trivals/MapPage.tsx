@@ -2,12 +2,12 @@ import { Map,View } from "ol"
 import TileLayer from "ol/layer/Tile";
 import {Vector as VectorSource} from "ol/source"
 import {Vector as VectorLayer} from "ol/layer"
-import Style from "ol/style/Style";
-import Fill from "ol/style/Fill";
+import {Fill, Stroke, Style} from "ol/style";
 import OSM from "ol/source/OSM";
 import { transform } from "ol/proj";
 import { useEffect, useRef } from "react"
 import GeoJSON from "ol/format/GeoJSON"
+import {fromLonLat} from 'ol/proj'
 import "./MapPage.css"
 import { XYZ } from "ol/source";
 
@@ -29,12 +29,15 @@ function createProvinceStyle(feature) {
         return new Style({
             fill: new Fill({
                 color:pattern
+            }),
+            stroke: new Stroke({
+                color:'#11111190'
             })
         })
     } else {
         return new Style({
             fill: new Fill({
-                color:"#111"
+                color:"#3372a9"
             })
         })
     }
@@ -67,8 +70,8 @@ function MapPage(){
         // const centerPos = transform([117.29, 31.85], 'EPSG:4326', 'EPSG:3857');
         map = new Map({
             view: new View({
-                center: [0,0],
-                zoom: 2,
+                center: fromLonLat([106.278179,38.46637]),
+                zoom: 4,
                 maxZoom: 15,
                 minZoom: 1
             }),
@@ -85,6 +88,9 @@ function MapPage(){
             ],
             target: mapElement.current
         });
+
+                provinceLayer.setVisible(true)
+                cityLayer.setVisible(false)
 
         map.getView().on('change:resolution', function(){
             const zoomLevel = map.getView().getZoom();
