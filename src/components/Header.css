@@ -1,0 +1,37 @@
+.header {
+    position: fixed;
+    top: 10px;
+    width: 100vw;
+    height: 10vh;
+}
+
+.header {
+    .logos{
+        background-color: rgba(255, 255, 255, 0.123);
+    }
+    div{
+        margin-left: 40px;
+        display: flex;
+        overflow: auto;
+        img {
+            display: block;
+            width: auto !important;
+            max-height: 10vh;
+        }
+    }
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.buttons {
+    
+}
+
+.homeButton {
+    background-color: rgba(0, 0, 0, 0.54);
+    border-radius: 30px;
+    margin-right: 20px;
+}

@@ -1,0 +1,26 @@
+.homeContent {
+    height: 100vh;
+    width: 100vw;
+    background-image: url("https://lindafang.cyou/pic/");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.homeText {
+    position: absolute;
+    top: calc(40vh - 120px);
+    margin-left: 80px;
+
+    /* display: block; */
+}
+.homeTextTitle {
+    font-size: 80px;
+    font-weight: bold;
+}
+
+.homeTextContent {
+    font-size: 20px;
+    font-weight: normal;
+}

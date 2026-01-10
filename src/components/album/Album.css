@@ -1,0 +1,15 @@
+.container {
+    background-color: aqua;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto auto;
+    border: 4px;
+}
+.grid-item1 {
+    background-color: blueviolet;
+}
+
+.item1 {
+    grid-column: 1;
+    grid-row: 1 span 3;
+}
